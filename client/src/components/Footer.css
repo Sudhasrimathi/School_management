@@ -1,0 +1,76 @@
+.Footer_container{
+       
+    max-width: 1440px; 
+    margin: 0 auto; 
+    background-color: black;
+    font-family: "Inter", sans-serif;
+    padding: 15px;
+    color: white;
+    margin-top: 50px;
+   
+}
+.Top_Section{
+    display: flex;
+    justify-content: space-between;
+    text-align:left;
+    border-bottom: 1px solid gray;
+    
+  
+}
+.section{
+    width: 300px;
+   margin: 20px;
+
+    
+}
+.section p:first-child{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+ .section p{
+    font-weight: 100;   /* no px */
+    font-size: 16px;
+    line-height: 20px;
+}
+
+
+.footer_icons a{
+    color: white;
+    margin-right: 5px;
+}
+/* .Footer_Nav{
+    display: flex;
+    flex-direction: column;
+    
+} */
+.Footer_Nav a{
+    line-height: 32px;
+    text-decoration: none;
+    color: white;
+    font-weight: 100;
+    font-size: 16px;
+    display: block;        
+    cursor: pointer;       
+    z-index: 1;      
+}
+.Fooder_Contact{
+    display: flex;
+    gap: 5px;
+    height: 30px;
+   
+    align-items: center;
+    margin-top: 10px;
+ 
+ 
+}
+.Bottom_section{
+    display: flex;
+    justify-content: center; /* horizontal centering */
+    align-items: center;     /* vertical centering */
+    gap: 6px;                /* spacing between icon and text */
+    padding: 10px 0;
+     font-weight: 100;
+    font-size: 16px;
+   
+}

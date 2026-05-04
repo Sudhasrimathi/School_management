@@ -8,10 +8,11 @@
    display: flex;
    align-items: center;
    justify-content: center;
-   border: 1px solid red;
+
    font-family: "Inter", sans-serif;
    font-optical-sizing: auto;
    font-style: normal;
+   margin-top: 10px;
 }
 
 .overlay {
@@ -75,4 +76,58 @@
 .btn-outline:hover {
   background: white;
   color: #00468c;
+}
+@media (max-width: 992px){
+ .hero{
+  height: 500px;
+
+}
+.hero h1{
+   font-size: 48px;
+}
+.hero p{
+  font-size: 20px;
+}
+
+}
+@media (max-width: 768px){
+
+ .hero{
+   min-height: 400px;
+    background-size: cover; /* fills container */
+  background-position: center top; /* focuses top of image */
+  
+
+}
+
+.hero h1{
+   font-size: clamp(20px, 5vw, 68px);
+   
+}
+.hero p{
+  font-size: clamp(12px, 3vw, 24px);
+}
+.hero-buttons {
+  flex-direction: column;
+   gap: 12px;              /* spacing between buttons */
+  align-items: center;
+}
+.btn-primary,
+.btn-outline{
+    width: auto;             /* fit text */
+  padding: 10px 20px;
+}
+}
+@media (max-width: 480px){
+
+ .hero{
+  height: 300px;
+
+}
+.hero h1{
+   font-size: 20px;
+}
+.hero p{
+  font-size: 10px;
+}
 }

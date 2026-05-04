@@ -2,8 +2,21 @@
 
 import React from "react";
 import "./Hero.css"
+import { useNavigate } from "react-router-dom";
 
 function Hero(){
+     const navigate  = useNavigate();
+
+
+    const handleAdmission = ()=>{
+          navigate('/admissions');
+    }
+
+    const handleContact = ()=>{
+          navigate('/contact');
+    }
+  
+
   return(
        <section className="hero">
       <div className="overlay">
@@ -15,8 +28,8 @@ function Hero(){
           </p>
 
           <div className="hero-buttons">
-            <button className="btn-primary">Apply Now →</button>
-            <button className="btn-outline">Learn More</button>
+            <button className="btn-primary" onClick={handleAdmission} >Apply Now →</button>
+            <button className="btn-outline" onClick={handleContact}>Contact Us</button>
           </div>
         </div>
       </div>

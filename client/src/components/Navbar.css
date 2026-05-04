@@ -1,27 +1,57 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
-
 
 .nav{
    background-color: white;
    width: 100%;
    font-family: "Inter", sans-serif;
-   font-optical-sizing: auto;
-   font-style: normal;
-  
-
 }
+
+/* container */
+
 .nav_container{
-      max-width: 1440px; 
-      margin: 0 auto; 
-      padding: 15px 15px;
-      display: flex; 
-      justify-content: space-between;
-      
-      align-items: center;
-      border: 1px solid red;
-
+   max-width: 1440px; 
+   margin: 0 auto; 
+   /* padding: 15px; */
+   display: flex; 
+   justify-content: space-between;
+   align-items: center;
+   box-shadow: 0 10px 20px rgba(10, 10, 10, 0.1);
+   /* border: 1px solid red; */
 }
+
+/* logo */
+
+.logo_container{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-left: 30px;
+}
+
+.nav_icon{
+    font-size: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color:#0d6efd;
+}
+
+.logo_container h3{
+    margin: 0;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.logo_container p{
+    margin: 0;
+    font-size: 14px;
+    color: gray;
+}
+
+/* navbar links */
+
 .navbar-links{
      list-style: none;
      display: flex;
@@ -29,18 +59,15 @@
      padding: 0;
      margin: 0;
 }
+
 .navbar-links a{
      text-decoration: none;
      color: black;
      font-size: 16px;
-     padding: 3px 3px; 
-     /* space around text */
-     border: 1px solid transparent; /* keep layout stable */
-    border-radius: 6px; /* optional rounded corners */
+     padding: 5px;
+     border-radius: 6px;
      transition: transform 0.3s ease, color 0.3s ease, border 0.3s ease;
-     display: inline-block; /* makes border behave like a box */
-    text-align: center;
-
+     display: inline-block;
 }
 
 .s_font{
@@ -48,43 +75,52 @@
 }
 
 .navbar-links a:hover{
-     transform: scale(1.2); /* Zoom in */
-    color: white;
-    font-size: 18px;
-    border: 1px solid blue;
-    background-color: blue;
-    
-   
-    
+     transform: scale(1.1);
+     color: white;
+     border: 1px solid blue;
+     background-color: blue;
 }
 
-.logo_container {
+/* hamburger */
+
+.menu_icon{
+    display: none;
+    cursor: pointer;
+}
+
+/* 📱 Mobile Responsive */
+
+@media (max-width:768px){
+
+.nav_container{
+    flex-wrap: wrap;
+}
+
+/* show hamburger */
+
+.menu_icon{
+    display: block;
+}
+
+/* hide menu */
+
+.navbar-links{
+    width: 100%;
+    flex-direction: column;
+    display: none;
+    gap: 15px;
+    padding-top: 15px;
+}
+
+/* show menu when active */
+
+.navbar-links.active{
     display: flex;
-    align-items: center;   /* vertically center */
-    gap: 12px;             /* space between icon and text */
-}
-.nav_icon {
-    font-size: 40px;       /* increase icon size */
-    color: white;       /* optional: change color */
-    display: flex;
-    align-items: center;
-    width: 60px;
-    height: 60px;
-    
-    background-color:  #0d6efd;
-    justify-items: center;
-    justify-content: center;
-
-}
-.logo_container h3 {
-    margin: 0;
-    font-weight: 700;
-    font-size: 20px;
 }
 
-.logo_container p {
-    margin: 0;
-    font-size: 14px;
-    color: gray;
-    font-weight: 100px;
+.navbar-links a{
+    padding: 10px;
+    text-align: right;
+}
+
 }
